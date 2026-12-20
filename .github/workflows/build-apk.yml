@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unzip project
         run: |
-          unzip -o LumaCam-RedmiNote12-AndroidProject.zip -d work
+          unzip -o *.zip -d work
           ls -la work/LumaCam
       - uses: actions/setup-java@v4
         with:
